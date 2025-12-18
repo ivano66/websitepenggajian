@@ -1,0 +1,60 @@
+:root{
+    --bg:#0f172a;           /* slate-900 */
+    --card:#111827;         /* gray-900 */
+    --muted:#94a3b8;        /* slate-400 */
+    --text:#e5e7eb;         /* gray-200 */
+    --accent:#22d3ee;       /* cyan-400 */
+    --accent-2:#38bdf8;     /* sky-400 */
+    --border:#1f2937;       /* gray-800 */
+    --danger:#ef4444;
+    --ok:#10b981;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+    background:linear-gradient(180deg,#0b1021 0%, #0f172a 100%);
+    color:var(--text);
+  }
+  a{color:var(--accent-2); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:980px;margin:0 auto;padding:16px}
+  .nav{
+    position:sticky; top:0; z-index:10;
+    background:rgba(15,23,42,.8); backdrop-filter:saturate(180%) blur(10px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{display:flex;align-items:center;gap:20px}
+  .brand{font-weight:700; letter-spacing:.5px}
+  .nav-links a{margin-right:14px;color:#cbd5e1}
+  .nav-links a:hover{color:#fff}
+  .footer{border-top:1px solid var(--border);padding:16px 0;color:var(--muted)}
+  
+  h1,h2,h3{margin:12px 0 8px}
+  .card{
+    background:linear-gradient(180deg,#0b1226, #0f172a);
+    border:1px solid var(--border); border-radius:14px; padding:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.02);
+  }
+  .grid{display:grid; gap:16px}
+  .grid-2{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .btn{
+    display:inline-block; background:var(--accent); color:#001018; font-weight:600;
+    border:none; border-radius:10px; padding:10px 14px; cursor:pointer
+  }
+  .btn:hover{filter:brightness(1.05)}
+  .btn-secondary{background:#1f2937;color:#e5e7eb}
+  .btn-danger{background:var(--danger); color:#fff}
+  .table{width:100%; border-collapse:collapse; overflow:hidden; border-radius:12px}
+  .table th, .table td{padding:10px 12px; border-bottom:1px solid var(--border)}
+  .table th{color:#cbd5e1; text-align:left; font-weight:600; background:#0b1226}
+  .table tr:hover td{background:#0e152b}
+  .input, select{
+    width:100%; background:#0b1226; color:#e5e7eb; border:1px solid var(--border);
+    border-radius:10px; padding:10px 12px; outline:none
+  }
+  label{color:#cbd5e1; font-size:.95rem}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .space{height:8px}
+  .note{color:var(--muted); font-size:.9rem}
+  .center{display:flex;align-items:center;justify-content:space-between}
+  
